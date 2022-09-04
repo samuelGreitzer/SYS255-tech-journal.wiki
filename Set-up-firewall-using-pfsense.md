@@ -13,8 +13,7 @@
 
 Now you can power on the client machine and make sure it can actually talk to stuff
 1. Make sure the IP of the client is properly configured to talk through the firewall and that the firewalls LAN interface is set as the default gateway on the client 
-     a. to do this go to control panel > network and internet > network and sharing center > select the network adapter connected to the firewall 
-        (ethernet0) > properties > Internet Protocol Version 4(TCP/IPv4). This will let you manually edit network configuration (thanks windows)
+> to do this go to control panel > network and internet > network and sharing center > select the network adapter connected to the firewall (ethernet0) > properties > Internet Protocol Version 4(TCP/IPv4). This will let you manually edit network configuration (thanks windows)
 2. open a browser and enter the IP of the LAN interface on the firewall to get the pfsense gui (default login is admin:pfsense)
 3. Run through the gui and configure however you like
 not it should work
