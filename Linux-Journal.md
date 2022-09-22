@@ -37,3 +37,18 @@ nmtui: pulls up a networking interface for checking and editing network properti
 vi: text editor
 
 
+
+# Firewall commands
+
+firewall-cmd: the basic firewall prefix command
+
+--reload: restarts the firewall, EXECUTE AFTER ALL CHANGES
+
+--permanent: sets any changes to be permanent, instead of having to reconfigure on every boot
+
+--add-port=<portid>/<protocol>: add a port to allow traffic through the firewall
+
+--remove-port=<portid>/<protocol>: remove a port to stop traffic getting through
+
+--query-port=<portid>/<protocol>: ask the firewall if the port is open or not
+
